@@ -1,0 +1,47 @@
+Comandos usados practica 1
+
+
+sudo apt update
+sudo apt install gnupg2 -y
+mkdir cifrado
+cd cifrado
+touch archivo.txt
+nano archivo.txt
+gpg -c archivo.txt
+cat archivo.txt.gpg
+gpg archivo.txt.gpg
+cat archivo.txt
+
+Comandos usados practica 2
+
+sudo apt update
+sudo apt install apache2 -y
+sudo apt install vsftpd -y
+sudo apt install openssh-server -y
+sudo systemctl start apache2
+sudo systemctl start vsftpd
+sudo systemctl start ssh
+sudo systemctl enable apache2
+sudo systemctl enable vsftpd
+sudo systemctl enable ssh
+sudo systemctl status apache2
+sudo systemctl status vsftpd
+sudo systemctl status ssh
+sudo iptables -A INPUT -p tcp --dport 80 -j DROP
+sudo iptables -A INPUT -p tcp --dport 21 -j DROP
+sudo iptables -A INPUT -p tcp --dport 22 -j DROP
+sudo iptables -L
+sudo iptables -D INPUT -p tcp --dport 80 -j DROP
+sudo iptables -D INPUT -p tcp --dport 21 -j DROP
+sudo iptables -D INPUT -p tcp --dport 22 -j DROP
+sudo iptables -L
+sudo apt install ufw -y
+sudo ufw enable
+sudo ufw deny 80
+sudo ufw deny 21
+sudo ufw deny 22
+sudo ufw status
+sudo ufw allow 80
+sudo ufw allow 21
+sudo ufw allow 22
+sudo ufw status
